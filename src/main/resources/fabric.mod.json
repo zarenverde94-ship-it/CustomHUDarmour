@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "customarmorhud",
+  "version": "${version}",
+  "name": "Custom Armor HUD",
+  "description": "Bottom-left armor HUD with live durability percentage.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.custom.armorhud.ArmorHudMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
